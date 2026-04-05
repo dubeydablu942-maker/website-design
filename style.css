@@ -1,0 +1,216 @@
+body {
+    font-family: Arial, sans-serif;   
+    margin: 0;                        
+    background: #f4f4f4;              
+}
+
+/* HEADR SECTION- Top me Library Hub heading */
+header {
+     background: #2c3e50;    
+     color: white;          
+     text-align: left;      
+     font-size: 8px;        
+     padding: 5px;          
+}
+
+/* NAVBAR- Home, Books, About, Contact, Login links */
+nav {
+    position: absolute;   
+    top: 10px;            
+    right: 20px;           
+}
+
+nav a {
+    color: white;          
+    margin-left: 10px;        
+    text-decoration: none; 
+    font-size: 12px;      
+}
+
+nav a:hover {
+    text-decoration: underline; 
+}
+
+/* COMMON SECTION STYLE
+ Sab sections (home, books, about,contact,login.)
+ */
+section {
+    background: white;     
+    margin: 5px;           
+    padding: 5px;          
+    border-radius: 5px;    
+}
+
+/* Home section ka background */
+#home {
+    background-color: #a2a7aa; 
+}
+
+/* Home heading (Home text) */
+.home {
+    font-size: 13px;
+    color: #2c3e50;
+    margin: 5px auto;
+    padding: 5px;
+    font-weight: 600;      
+    letter-spacing: 1px;   
+}
+
+/* Home background video */
+.home-video {
+    width: 110%;          
+    max-width: 650px;      
+    height: 200px;
+    object-fit: cover;     
+    display: block;
+    margin: 0 auto;        
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); 
+}
+
+/* Home paragraph text */
+.home-text {
+    font-size: 10px;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+/* BOOKS SECTION */
+#books h2 {
+    font-size: 13px;
+    color: #2c3e50;
+    margin: 5px auto;
+    padding: 5px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* Individual book boxes */
+.book {
+    font-size: 10px;
+    background: #ecf0f1;
+    color: #2c3e50;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+/* ABOUT SECTION */
+#about {
+    background-color: #a4a8ac;
+    margin: 5px;
+    padding: 5px;
+}
+
+/* About heading */
+.about {
+    font-size: 13px;
+    background-color: white;
+    color: #2c3e50;
+    margin: 5px auto;
+    padding: 5px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* About section image */
+.about-img {
+    width: 650px;
+    height: 250px;
+    object-fit: cover;     
+    display: block;
+    margin: 5px auto;
+    border-radius: 10px;
+}
+
+/* About paragraph */
+.about-text {
+    font-size: 10px;
+    background-color: #ecf0f1;
+    color: #2c3e50;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+/* CONTACT & LOGIN SECTION */
+#contact,
+#login {
+    background-color: white;
+    width: 100%;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 0 8px rgba(0,0,0,0.12); 
+}
+
+/* Contact & Login headings section */
+#contact h4,
+#login h5 {
+    font-size: 13px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+/* INPUT & TEXTAREA */
+#contact input,
+#contact textarea,
+#login input {
+    font-size: 7px;
+    width: 40%;
+    display: block;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    padding: 1px 2px;
+    margin-bottom: 2px;
+}
+
+/* Message box height */
+#contact textarea {
+    min-height: 50px;
+    resize: none;         
+}
+
+/* BUTTONS */
+#contact button,
+#login button {
+    background: #2980b9;
+    color: white;
+    border: none;
+    font-size: 8px;
+    padding: 2px 5px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+#contact button:hover,
+#login button:hover {
+    background-color: #2c3e50;
+}
+
+/* LOGIN RESULT MESSAGE */
+#loginResult {
+    font-size: 7px;
+    margin-top: 5px;
+}
+
+/* FOOTER */
+footer {
+    background: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 1px;
+    font-size: 8px;
+}
+
+
+
+
+
+   

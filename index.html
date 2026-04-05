@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Hub</title>
+
+    <!-- CSS file link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <h1> 📚 Library Hub</h1>
+    <p>Knowledge for Everyone</p>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#books">Books</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#login">Login</a>
+</nav>
+
+<!-- ===== HOME ===== -->
+<h1 class="home">Home</h1>
+<p class="home-text">
+        Welcome to Library Hub.  
+         Ye ek simple library website project hai college ke liye. 
+    </p>
+<section id="home" class="home">
+           
+        <video class="home-video" autoplay muted loop onloadedmetadata="this.playbackRate=0.5">
+        <source src="media/video/assets.mp4" type="video/mp4">
+    </video>
+    
+    
+</section>
+
+<!-- ===== BOOKS ===== -->
+<section id="books">
+ <h2>Book</h2>   
+
+    <div class="book">📚 C Programming - Dennis Ritchie</div>
+    <div class="book">📚 Data Structures - Mark Allen</div>
+    <div class="book">📚 HTML & CSS - John Duckett</div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<h3 class="about">About us </h3>
+<p class="about-text">
+        Library Hub ek digital library hai jisme students books ki information
+        easily dekh sakte hain.
+    </p>
+<section id="about">
+    
+    
+    <img src="media/image/library.jpg" alt="Library image" class="about-img">
+
+    
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+    <h4>Contact</h4>
+    <form onsubmit="sendMessage(); return false;">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<!-- ===== Login ===== -->
+<section id="login">
+    <h5>Login</h5>
+
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button onclick="login()">Login</button>
+
+    <p id="loginResult"></p>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p> 2026 Library Hub | College Project</p> 
+</footer>
+
+<!-- JS file link -->
+<script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+ 
